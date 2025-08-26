@@ -1,0 +1,28 @@
+# R history, data, and project files
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+*.Rproj
+
+# knitr / bookdown caches
+*_cache/
+*.utf8.md
+*.knit.md
+
+# Temporary and log files
+*.log
+*.tmp
+*.swp
+
+# Output folders except docs (GitHub Pages uses docs)
+_book/
+_bookdown_files/
+
+# Always include docs folder and all contents
+!docs/
+!docs/**
+
+# RStudio environment files
+.Rproj.user/
+.Rproj.user/*
